@@ -1,0 +1,365 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-20T00:00:00Z",
+  "apps": [
+    {
+      "id": "senchakjun",
+      "packageId": "com.senchakjun.senchakjun",
+      "accent": "#F06A98",
+      "accentDark": "#D44D7D",
+      "bgTint": "#FFF0F5",
+      "iconEmoji": "🍀",
+      "coupon": "CHIIWALL",
+      "couponReward": {
+        "ko": "별사탕 500 + 도토리 10 + 소환권 3",
+        "en": "500 Star Candy + 10 Acorns + 3 Tickets",
+        "ja": "こんぺいとう500 + どんぐり10 + 召喚券3",
+        "zh": "星星糖500 + 橡實10 + 召喚券3"
+      },
+      "utm": "utm_source%3Dapp_promo%26utm_campaign%3Dwall_bridge",
+      "placements": ["chiikawa_hero", "chiikawa_banner", "chiikawa_sheet", "cozy", "capybara", "spacetree", "demonslayer_list"],
+      "priority": 100,
+      "title": {
+        "ko": "선착순입니다 : 사스마타 키우기",
+        "en": "First-Come Idle: Cute Squad",
+        "ja": "先着順です：草むしり放置RPG",
+        "zh": "先搶先贏：可愛除草放置",
+        "es": "First-Come Idle: Escuadrón Lindo",
+        "pt": "First-Come Idle: Esquadrão Fofo",
+        "de": "First-Come Idle: Süße Truppe"
+      },
+      "subtitle": {
+        "ko": "작고 귀여운 친구들과 제초·토벌 힐링 방치형 RPG",
+        "en": "Adorable weeding & dungeon idle RPG with cozy friends",
+        "ja": "ちいさくて可愛い仲間と草むしり＆討伐の放置RPG",
+        "zh": "與可愛軟萌夥伴一起除草討伐的療癒放置RPG",
+        "es": "Tierno RPG inactivo de recolección y aventuras",
+        "pt": "RPG ocioso fofo de missões e amigos adoráveis",
+        "de": "Niedliches Idle-RPG mit süßen Gefährten"
+      },
+      "badge": {
+        "ko": "인기 추천",
+        "en": "Popular",
+        "ja": "おすすめ",
+        "zh": "人氣推薦",
+        "es": "Popular",
+        "pt": "Popular",
+        "de": "Beliebt"
+      },
+      "cta": {
+        "ko": "지금 플레이",
+        "en": "Play Now",
+        "ja": "遊んでみる",
+        "zh": "立即遊玩",
+        "es": "Jugar ahora",
+        "pt": "Jogar agora",
+        "de": "Jetzt spielen"
+      }
+    },
+    {
+      "id": "unmyeong365",
+      "packageId": "com.unmyeong365.unmyeong365",
+      "accent": "#8B5CF6",
+      "accentDark": "#6D28D9",
+      "bgTint": "#1E1930",
+      "iconEmoji": "🔮",
+      "coupon": "",
+      "placements": ["demonslayer_result", "demonslayer_daily", "ddiunse", "brain5min"],
+      "priority": 98,
+      "title": {
+        "ko": "운명365 - 2027 신년운세·사주·타로",
+        "en": "Fate365 - Tarot & Daily Fortune",
+        "ja": "運命365 - 今日の運勢・タロット・相性",
+        "zh": "命運365 - 2027運勢・塔羅・合盤",
+        "es": "Fate365 - Tarot y Fortuna Diaria",
+        "pt": "Fate365 - Tarot e Destino Diário",
+        "de": "Fate365 - Tarot & Tageshoroskop"
+      },
+      "subtitle": {
+        "ko": "호흡 궁합이 재밌었다면? 정통 사주·속마음 타로·궁합까지!",
+        "en": "Enjoyed the match? Try deep Tarot, Love & Compatibility readings",
+        "ja": "相性診断が楽しかった？本格的なタロットと相性占いを体験",
+        "zh": "喜歡配對測試嗎？來看看塔羅占卜、戀愛與緣分分析",
+        "es": "¿Te gustó el test? Descubre tarot y compatibilidad diaria",
+        "pt": "Curtiu o teste? Veja tarot e compatibilidade completa",
+        "de": "Gefällt dir der Test? Entdecke Tarot & Tagesorakel"
+      },
+      "badge": {
+        "ko": "추천 운세",
+        "en": "Recommended",
+        "ja": "おすすめ",
+        "zh": "推薦占卜",
+        "es": "Recomendado",
+        "pt": "Recomendado",
+        "de": "Empfohlen"
+      },
+      "cta": {
+        "ko": "운세 보러가기",
+        "en": "Read Fortune",
+        "ja": "占ってみる",
+        "zh": "前往占卜",
+        "es": "Ver fortuna",
+        "pt": "Ver destino",
+        "de": "Orakel öffnen"
+      }
+    },
+    {
+      "id": "cozytidyjam",
+      "packageId": "com.jbmsoft.cozytidyjam",
+      "accent": "#C88850",
+      "accentDark": "#965B2D",
+      "bgTint": "#FFF7EC",
+      "iconEmoji": "🧺",
+      "coupon": "",
+      "placements": ["chiikawa_list", "senchakjun", "capybara", "spacetree", "demonslayer_list"],
+      "priority": 90,
+      "title": {
+        "ko": "모아모아 정리함: 힐링 ASMR 퍼즐",
+        "en": "Cozy Tidy Jam: No-Timer ASMR",
+        "ja": "ぽかぽか整理棚：癒やしASMRパズル",
+        "zh": "暖暖收納櫃：療癒ASMR整理益智",
+        "es": "Cozy Tidy Jam: Puzle ASMR",
+        "pt": "Cozy Tidy Jam: Puzzle ASMR",
+        "de": "Cozy Tidy Jam: ASMR-Puzzle"
+      },
+      "subtitle": {
+        "ko": "시간제한 없이 톡톡 정리하는 동화 감성 힐링 퍼즐",
+        "en": "Stress-free cozy organizing puzzle with soothing ASMR clicks",
+        "ja": "時間制限なし！心地よいASMR音でまったり片付けパズル",
+        "zh": "無時間限制，伴隨療癒ASMR音效的可愛收納遊戲",
+        "es": "Puzle relajante de orden sin límite de tiempo con ASMR",
+        "pt": "Quebra-cabeça relaxante de organização sem timer com ASMR",
+        "de": "Entspanntes Aufräum-Puzzle ohne Zeitdruck mit ASMR"
+      },
+      "badge": {
+        "ko": "힐링 추천",
+        "en": "Cozy Pick",
+        "ja": "癒やし枠",
+        "zh": "療癒推薦",
+        "es": "Relajante",
+        "pt": "Relaxante",
+        "de": "Entspannt"
+      },
+      "cta": {
+        "ko": "정리 시작",
+        "en": "Try Free",
+        "ja": "無料で遊ぶ",
+        "zh": "免費試玩",
+        "es": "Probar gratis",
+        "pt": "Testar grátis",
+        "de": "Gratis testen"
+      }
+    },
+    {
+      "id": "watermelon_game",
+      "packageId": "com.jbmsoft.watermelon_game",
+      "accent": "#F59E0B",
+      "accentDark": "#D97706",
+      "bgTint": "#FFFBEB",
+      "iconEmoji": "🍊",
+      "coupon": "",
+      "placements": ["chiikawa_list", "senchakjun", "cozy", "demonslayer_list"],
+      "priority": 86,
+      "title": {
+        "ko": "카피바라 머지: 유자 온천 수박게임",
+        "en": "Capybara Merge: Yuzu Onsen",
+        "ja": "カピバラマージ：ゆず温泉パズル",
+        "zh": "水豚合成：柚子溫泉西瓜遊戲",
+        "es": "Capybara Merge: Onsen Yuzu",
+        "pt": "Capybara Merge: Onsen Yuzu",
+        "de": "Capybara Merge: Yuzu Onsen"
+      },
+      "subtitle": {
+        "ko": "말랑한 카피바라를 합쳐 왕유자 온천을 완성하세요!",
+        "en": "Drop & merge cute capybaras in a steaming yuzu hot spring",
+        "ja": "もちもちカピバラを合体！ゆず温泉でほっこりパズル",
+        "zh": "把圓滾滾水豚合體成超大溫泉霸主，超紓壓！",
+        "es": "Combina capibaras adorables en aguas termales de yuzu",
+        "pt": "Combine capivaras fofas em uma fonte termal relaxante",
+        "de": "Kombiniere süße Wasserschweine im warmen Yuzu-Onsen"
+      },
+      "badge": {
+        "ko": "추천 퍼즐",
+        "en": "Fun Pick",
+        "ja": "人気パズル",
+        "zh": "熱門益智",
+        "es": "Recomendado",
+        "pt": "Destaque",
+        "de": "Tipp"
+      },
+      "cta": {
+        "ko": "합치러 가기",
+        "en": "Play Now",
+        "ja": "遊ぶ",
+        "zh": "去合成",
+        "es": "Jugar",
+        "pt": "Jogar",
+        "de": "Spielen"
+      }
+    },
+    {
+      "id": "spacetree",
+      "packageId": "com.JBMSOFT.spacetree",
+      "accent": "#38BDF8",
+      "accentDark": "#0284C7",
+      "bgTint": "#0F172A",
+      "iconEmoji": "🌌",
+      "coupon": "",
+      "placements": ["demonslayer_list", "demonslayer_result", "chiikawa_list", "senchakjun", "cozy"],
+      "priority": 82,
+      "title": {
+        "ko": "별빛 우주 나무 키우기",
+        "en": "Starlight Cosmic Tree Idle",
+        "ja": "星明かりの宇宙の木：癒やし放置",
+        "zh": "星光宇宙之樹：療癒放置遊戲",
+        "es": "Árbol Cósmico Estelar Idle",
+        "pt": "Árvore Cósmica Estelar Idle",
+        "de": "Sternenlicht Weltenbaum Idle"
+      },
+      "subtitle": {
+        "ko": "감성 음악과 함께 별빛 정원을 키우는 힐링 방치형",
+        "en": "Grow a glowing cosmic tree with dreamy ambient music",
+        "ja": "美しい音色とともに星の木を育てる幻想放置ゲーム",
+        "zh": "伴隨夢幻音樂培育發光宇宙之樹的療癒放置體驗",
+        "es": "Cultiva un árbol estelar con música relajante",
+        "pt": "Cultive uma árvore cósmica com música calma",
+        "de": "Lass einen leuchtenden Sternenbaum bei ruhiger Musik wachsen"
+      },
+      "badge": {
+        "ko": "감성 힐링",
+        "en": "Ambient",
+        "ja": "幻想癒やし",
+        "zh": "夢幻療癒",
+        "es": "Ambiental",
+        "pt": "Zen",
+        "de": "Ambient"
+      },
+      "cta": {
+        "ko": "별빛 정원 가기",
+        "en": "Explore",
+        "ja": "見てみる",
+        "zh": "前往花園",
+        "es": "Explorar",
+        "pt": "Explorar",
+        "de": "Entdecken"
+      }
+    },
+    {
+      "id": "mumu",
+      "packageId": "com.jbmsoft.mumu",
+      "accent": "#6366F1",
+      "accentDark": "#4338CA",
+      "bgTint": "#111827",
+      "iconEmoji": "🌙",
+      "coupon": "",
+      "placements": ["spacetree", "chiikawa_list"],
+      "priority": 75,
+      "title": {
+        "ko": "뭄무: 백색소음·빗소리·수면",
+        "en": "Mumu: White Noise & Sleep",
+        "ja": "ムム：ホワイトノイズ・雨音・睡眠",
+        "zh": "Mumu：白噪音・雨聲・助眠",
+        "es": "Mumu: Ruido Blanco y Sueño",
+        "pt": "Mumu: Ruído Branco e Sono",
+        "de": "Mumu: Weißes Rauschen & Schlaf"
+      },
+      "subtitle": {
+        "ko": "빗소리·불멍·이명 마스킹으로 편안한 밤과 집중 시간",
+        "en": "Rain, campfire & sound mixer for deep sleep and focus",
+        "ja": "雨音や焚き火サウンドでぐっすり睡眠と集中サポート",
+        "zh": "雨聲、營火與混音器，陪伴你的好眠與專注時光",
+        "es": "Lluvia, fogata y mezclador de sonidos para dormir mejor",
+        "pt": "Chuva, fogueira e mix de sons para dormir e focar",
+        "de": "Regen, Lagerfeuer & Mixer für erholsamen Schlaf"
+      },
+      "badge": {
+        "ko": "수면 추천",
+        "en": "Sleep",
+        "ja": "睡眠サポート",
+        "zh": "助眠推薦",
+        "es": "Sueño",
+        "pt": "Sono",
+        "de": "Schlaf"
+      },
+      "cta": {
+        "ko": "소리 듣기",
+        "en": "Listen",
+        "ja": "聴いてみる",
+        "zh": "立即聆聽",
+        "es": "Escuchar",
+        "pt": "Ouvir",
+        "de": "Anhören"
+      }
+    },
+    {
+      "id": "ddiunse",
+      "packageId": "com.jbmsoft.ddiunse",
+      "accent": "#EA580C",
+      "accentDark": "#C2410C",
+      "bgTint": "#FFF7ED",
+      "iconEmoji": "🧧",
+      "coupon": "",
+      "placements": ["unmyeong365", "brain5min"],
+      "priority": 72,
+      "title": {
+        "ko": "띠별 운세 - 큰글씨 오늘의 운세",
+        "en": "Zodiac Fortune - Big Text",
+        "ja": "干支占い - 大きな文字の今日の運勢",
+        "zh": "生肖運勢 - 大字今日運勢"
+      },
+      "subtitle": {
+        "ko": "큰글씨로 시원하게 보는 12띠·가족·2027 신년운세",
+        "en": "Clear daily zodiac readings & 2027 fortune cards",
+        "ja": "見やすい大文字で毎日の干支運勢とカード共有",
+        "zh": "清晰大字每天看12生肖與2027新年運勢"
+      },
+      "badge": {
+        "ko": "매일 운세",
+        "en": "Daily",
+        "ja": "毎日",
+        "zh": "每日"
+      },
+      "cta": {
+        "ko": "오늘 운세 보기",
+        "en": "Check Now",
+        "ja": "チェック",
+        "zh": "立即查看"
+      }
+    },
+    {
+      "id": "brain5min",
+      "packageId": "com.jbmsoft.brain5min",
+      "accent": "#10B981",
+      "accentDark": "#047857",
+      "bgTint": "#ECFDF5",
+      "iconEmoji": "🧩",
+      "coupon": "",
+      "placements": ["ddiunse", "unmyeong365"],
+      "priority": 70,
+      "title": {
+        "ko": "치매예방 두뇌게임 - 큰글씨 스도쿠",
+        "en": "Daily Brain 5Min - Big Sudoku",
+        "ja": "脳トレ5分 - 大きな文字の数独",
+        "zh": "每日健腦5分鐘 - 大字數獨"
+      },
+      "subtitle": {
+        "ko": "하루 5분! 큰글씨 스도쿠·화투짝·속담 퀴즈로 두뇌 활력",
+        "en": "5 minutes a day! Large-text Sudoku & memory quizzes",
+        "ja": "1日5分！見やすい数独と記憶クイズで脳をリフレッシュ",
+        "zh": "每天5分鐘！大字數獨與記憶力益智練習"
+      },
+      "badge": {
+        "ko": "두뇌 건강",
+        "en": "Brain",
+        "ja": "脳トレ",
+        "zh": "健腦"
+      },
+      "cta": {
+        "ko": "5분 시작",
+        "en": "Start",
+        "ja": "はじめる",
+        "zh": "開始練習"
+      }
+    }
+  ]
+}

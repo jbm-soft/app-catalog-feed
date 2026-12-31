@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2026-12-29T12:00:00Z",
+  "updatedAt": "2027-01-01T02:00:00Z",
   "apps": [
     {
       "id": "senchakjun",
@@ -568,13 +568,20 @@
       "placements": [
         "demonslayer_result",
         "demonslayer_daily",
+        "chiikawa_hero",
+        "chiikawa_banner",
+        "chiikawa_list",
+        "chiikawa_sheet",
+        "cozy",
+        "capybara",
+        "senchakjun",
         "ddiunse",
         "brain5min",
         "sobicoupon",
         "spinvest",
         "mumu"
       ],
-      "priority": 98,
+      "priority": 102,
       "title": {
         "ko": "운명365 - 2027 신년운세·사주·타로",
         "en": "Fate365 - Tarot & Daily Fortune",
@@ -585,7 +592,7 @@
         "de": "Fate365 - Tarot & Tageshoroskop"
       },
       "subtitle": {
-        "ko": "호흡 궁합이 재밌었다면? 정통 사주·속마음 타로·궁합까지!",
+        "ko": "2027 신년운세·정통 사주·속마음 타로·궁합까지 무료 확인!",
         "en": "Enjoyed the match? Try deep Tarot, Love & Compatibility readings",
         "ja": "相性診断が楽しかった？本格的なタロットと相性占いを体験",
         "zh": "喜歡配對測試嗎？來看看塔羅占卜、戀愛與緣分分析",
@@ -594,7 +601,7 @@
         "de": "Gefällt dir der Test? Entdecke Tarot & Tagesorakel"
       },
       "badge": {
-        "ko": "추천 운세",
+        "ko": "2027 신년특수",
         "en": "Recommended",
         "ja": "おすすめ",
         "zh": "推薦占卜",

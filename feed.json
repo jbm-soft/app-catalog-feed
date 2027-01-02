@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updatedAt": "2027-01-02T15:20:00Z",
+  "updatedAt": "2027-01-02T16:56:51Z",
   "apps": [
     {
       "id": "senchakjun",
@@ -12,9 +12,7 @@
       "iconEmoji": "🍀",
       "coupon": "CHIIWALL",
       "placements": [
-        "chiikawa_hero",
         "chiikawa_banner",
-        "chiikawa_sheet",
         "cozy",
         "capybara",
         "spacetree",
@@ -68,7 +66,7 @@
         "es": "500 Dulces + 10 Bellotas + 3 Boletos",
         "pt": "500 Doces + 10 Bolotas + 3 Bilhetes"
       },
-      "utm": "utm_source%3Dapp_promo%26utm_campaign%3Dwall_bridge"
+      "utm": ""
     },
     {
       "id": "demonslayer",
@@ -513,15 +511,19 @@
       "accentDark": "#BE185D",
       "bgTint": "#1E1426",
       "iconEmoji": "💥",
-      "coupon": "",
+      "coupon": "CHIIWAK",
       "placements": [
+        "chiikawa_hero",
+        "chiikawa_sheet",
+        "chiikawa_list",
+        "demonslayer_list",
         "crimson",
         "astra",
         "capybara",
         "cozy",
         "senchakjun"
       ],
-      "priority": 80,
+      "priority": 95,
       "title": {
         "ko": "왁뿌볼 3D : ASMR 크런치 부수기",
         "en": "Wakppu Ball 3D: ASMR Crunch",
@@ -557,6 +559,15 @@
         "es": "Jugar",
         "pt": "Jogar",
         "de": "Spielen"
+      },
+      "couponReward": {
+        "ko": "별보석 500 + 골드 5,000",
+        "en": "500 Star Gems + 5,000 Gold",
+        "ja": "スタージェム500 + ゴールド5,000",
+        "zh": "星鑽500 + 金幣5,000",
+        "es": "500 Gemas + 5,000 Oro",
+        "pt": "500 Gemas + 5.000 Ouro",
+        "de": "500 Juwelen + 5.000 Gold"
       }
     },
     {
@@ -571,10 +582,7 @@
       "placements": [
         "demonslayer_result",
         "demonslayer_daily",
-        "chiikawa_hero",
-        "chiikawa_banner",
         "chiikawa_list",
-        "chiikawa_sheet",
         "cozy",
         "capybara",
         "senchakjun",
@@ -1058,6 +1066,82 @@
         "ko": "스포츠",
         "en": "Sports",
         "ja": "スポーツ"
+      },
+      "cta": {
+        "ko": "열기",
+        "en": "Open",
+        "ja": "開く"
+      }
+    },
+    {
+      "id": "fieldquote",
+      "packageId": "com.jbmsoft.fieldquote",
+      "iconUrl": "https://jbm-soft.github.io/app-catalog-feed/icons/fieldquote.png",
+      "accent": "#2563EB",
+      "accentDark": "#1D4ED8",
+      "bgTint": "#EFF6FF",
+      "iconEmoji": "📋",
+      "coupon": "",
+      "placements": [
+        "sobicoupon",
+        "spinvest",
+        "picslim",
+        "bo10000",
+        "unmyeong365"
+      ],
+      "priority": 85,
+      "title": {
+        "ko": "필드쿼트 - 현장 견적서·거래명세서 PDF",
+        "en": "FieldQuote: Estimate & Invoice PDF",
+        "ja": "FieldQuote: 現場見積書・作業完了書PDF"
+      },
+      "subtitle": {
+        "ko": "현장 30초 견적서 작성·전자서명·시공 사진 PDF 보고서",
+        "en": "30s contractor quotes, client signatures & job photo PDF reports",
+        "ja": "現場で30秒見積作成・手書きサイン・施工写真PDFを即共有"
+      },
+      "badge": {
+        "ko": "업무 필수",
+        "en": "Pro Tool",
+        "ja": "仕事ツール"
+      },
+      "cta": {
+        "ko": "견적 만들기",
+        "en": "Open",
+        "ja": "開く"
+      }
+    },
+    {
+      "id": "qrcode",
+      "packageId": "com.JBMSOFT.qrcode",
+      "iconUrl": "https://jbm-soft.github.io/app-catalog-feed/icons/qrcode.png",
+      "accent": "#0EA5E9",
+      "accentDark": "#0369A1",
+      "bgTint": "#F0F9FF",
+      "iconEmoji": "📱",
+      "coupon": "",
+      "placements": [
+        "sobicoupon",
+        "spinvest",
+        "picslim",
+        "bo10000",
+        "unmyeong365"
+      ],
+      "priority": 75,
+      "title": {
+        "ko": "인스턴트 QR - 초고속 스캔·생성기",
+        "en": "Instant QR: Scanner & Maker",
+        "ja": "Instant QR：高速スキャン＆作成"
+      },
+      "subtitle": {
+        "ko": "와이파이·연락처·URL QR코드 1초 생성 및 깔끔한 스캔",
+        "en": "Fast QR scanner & Wi-Fi, contact, URL code generator",
+        "ja": "Wi-Fi・連絡先・URLのQRコードを1秒作成＆高速読取"
+      },
+      "badge": {
+        "ko": "간편 유틸",
+        "en": "Utility",
+        "ja": "便利ツール"
       },
       "cta": {
         "ko": "열기",
